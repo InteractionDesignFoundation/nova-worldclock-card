@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 
 final class WorldClockController
 {
-    /** @return array{string, array{name: string, time: string, night: bool}} */
+    /** @return array<string, array{name: string, time: string, night: bool}> */
     public function timezones(Request $request): array
     {
         $request->validate([

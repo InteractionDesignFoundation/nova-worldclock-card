@@ -6,17 +6,11 @@
     </UndefinedInterfaceMethod>
   </file>
   <file src="src/Http/Controllers/WorldClockController.php">
-    <LessSpecificReturnStatement>
-      <code><![CDATA[$times]]></code>
-    </LessSpecificReturnStatement>
     <MixedArgument>
       <code><![CDATA[$timeFormat]]></code>
     </MixedArgument>
     <MixedAssignment>
       <code><![CDATA[$timeFormat]]></code>
     </MixedAssignment>
-    <MoreSpecificReturnType>
-      <code><![CDATA[array{string, array{name: string, time: string, night: bool}}]]></code>
-    </MoreSpecificReturnType>
   </file>
 </files>
